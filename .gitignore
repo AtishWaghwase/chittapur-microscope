@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Video assets — too large for git; drop into videos/ on each kiosk.
+videos/*
+!videos/.gitkeep
+
+# Editor / OS junk
+.vscode/
+.idea/
+.DS_Store
+*.swp
